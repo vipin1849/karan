@@ -1,5 +1,5 @@
 // Owner dashboard API + shared helpers (English only)
-export const getServer = () => localStorage.getItem('kr_server') || 'http://localhost:5100';
+export const getServer = () => localStorage.getItem('kr_server') || 'https://karan-backend-api.onrender.com';
 export const setServer = (v) => localStorage.setItem('kr_server', v.replace(/\/$/, ''));
 export async function api(path, opts = {}) {
   const token = localStorage.getItem('kr_token');
